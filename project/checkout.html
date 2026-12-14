@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Secure Checkout — THOMAS ECOM SERVICES</title><meta name="description" content="Review your order and continue to secure Stripe Checkout.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/page.css?v=20261218-1">
+</head>
+<body>
+<header><div class="wrap head"><a class="logo" href="/" aria-label="THOMAS ECOM SERVICES home"><img class="logo-mark" src="assets/logo-mark.svg" alt=""><span class="logo-text"><span class="logo-name">THOMAS</span><span class="logo-sub">ECOM SERVICES</span></span></a><a class="cart-link" href="/cart">Back to cart <span class="cart-count" data-cart-count>0</span></a></div></header>
+<main class="wrap store-main">
+<div class="eyebrow">Secure checkout</div><h1>Review your order</h1>
+<p class="page-intro">Continue to Stripe’s secure checkout to enter your email, delivery address, and payment details. Your order is charged only after you confirm payment there.</p>
+<div id="checkoutMessage" class="smallprint" role="status" aria-live="polite"></div>
+<div class="store-layout">
+<section class="store-panel checkout-panel">
+<form id="checkoutForm" class="checkout-form">
+<fieldset><legend><h2>Delivery and payment</h2></legend>
+<p>Stripe securely collects your contact information, U.S. shipping address, and payment details. Applicable sales tax is calculated from your delivery address, and Stripe shows your final total before you pay.</p>
+<label class="field" for="shippingMethod"><span>Shipping method</span><select id="shippingMethod" name="shipping_method" required>
+<option value="standard" selected>Standard Shipping (3–5 business days)</option>
+<option value="express">Express Shipping (2 business days)</option>
+<option value="next-day">Next-Day Shipping (1 business day)</option>
+</select></label>
+<p class="smallprint">Standard shipping is free on merchandise orders of $50 or more. Other rates are flat-rate estimates shown before payment.</p>
+</fieldset>
+<div class="field"><label class="check-row" for="policyAgreement"><input id="policyAgreement" name="policy_agreement" type="checkbox" value="agreed" required><span>I agree to the <a href="/terms-of-service">Terms of Service</a>, <a href="/shipping-policy">Shipping Policy</a>, and <a href="/refund-policy">30-Day Return Policy</a>.</span></label></div>
+<button id="submitOrder" class="primary" type="submit">Continue to secure payment</button>
+<p class="smallprint">Payments are processed by Stripe. Card details are entered on Stripe’s encrypted checkout page and are not stored by this website.</p>
+</form>
+<div id="checkoutEmpty" class="empty-state" hidden><h2>Your cart is empty</h2><p>Add an in-stock product before checking out.</p><a class="primary" href="/#shop">Browse products</a></div>
+</section>
+<aside class="summary-panel"><h2>Order summary</h2><div id="checkoutItems"></div><div id="checkoutTotals"></div><p class="smallprint">Applicable tax is calculated by Stripe from your delivery address. You will review the exact total before paying.</p></aside>
+</div></main>
+<footer class="site-footer"><div class="wrap"><div class="footer-contact"><strong>THOMAS ECOM SERVICES</strong><span>4528 S 23rd St #4, Milwaukee, WI 53221</span><a href="mailto:admin@thecoms.top">admin@thecoms.top</a><a href="tel:+14147455781">+1 414-745-5781</a><span>Monday–Friday, 9:00 AM–5:00 PM EST</span></div><nav class="footer-nav" aria-label="Footer"><a href="/shipping-policy">Shipping Policy</a><a href="/refund-policy">Refund &amp; Return Policy</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms-of-service">Terms of Service</a><a href="/faq.html">FAQ</a><a href="/contact">Contact</a></nav><p class="smallprint">Secure online payments are processed by Stripe.</p><div class="footer-bottom"><span>© 2026 THOMAS ECOM SERVICES. All rights reserved.</span><span>Support hours: Monday–Friday, 9:00 AM–5:00 PM EST</span></div></div></footer>
+<script type="module" src="assets/store.js?v=20261218-1"></script><script type="module" src="assets/checkout.js?v=20261218-1"></script>
+</body></html>

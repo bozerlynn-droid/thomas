@@ -1,0 +1,9 @@
+worker.js
+wrangler.jsonc
+README.md
+.DS_Store
+.assetsignore
+.dev.vars*
+.dev.*
+.env*
+.wrangler/

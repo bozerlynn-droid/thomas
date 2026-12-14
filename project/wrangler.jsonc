@@ -1,0 +1,42 @@
+{
+  "name": "thomas-ecom-services",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-13",
+  "workers_dev": true,
+  "keep_vars": true,
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "404-page"
+  },
+  "vars": {
+    "SITE_URL": "https://thecoms.top",
+    "SUPPORT_EMAIL": "admin@thecoms.top",
+    "RESEND_FROM_EMAIL": "THOMAS ECOM SERVICES <admin@thecoms.top>"
+  },
+  
+  // ...
+  "observability": {
+    "enabled": false,
+    "head_sampling_rate": 1,
+    "redact_query_string": false,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "invocation_logs": true,
+      "persist": true
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true
+    },
+    "issues": {
+      "enabled": true
+    }
+  }
+  // ...
+
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="38" viewBox="0 0 370 38" role="img" aria-labelledby="title">
+  <title id="title">Visa, Mastercard, American Express, Discover, and secure site</title>
+  <g font-family="Arial,sans-serif" font-weight="700">
+    <rect x="1" y="3" width="58" height="30" rx="4" fill="#fff" stroke="#dce1ea"/>
+    <text x="30" y="24" text-anchor="middle" fill="#1434cb" font-size="20" font-style="italic">VISA</text>
+    <rect x="66" y="3" width="58" height="30" rx="4" fill="#fff" stroke="#dce1ea"/>
+    <circle cx="92" cy="18" r="10" fill="#eb001b"/><circle cx="102" cy="18" r="10" fill="#f79e1b" fill-opacity=".92"/>
+    <rect x="131" y="3" width="58" height="30" rx="4" fill="#2e77bc"/>
+    <text x="160" y="17" text-anchor="middle" fill="#fff" font-size="9">AMERICAN</text><text x="160" y="26" text-anchor="middle" fill="#fff" font-size="8">EXPRESS</text>
+    <rect x="196" y="3" width="58" height="30" rx="4" fill="#fff" stroke="#dce1ea"/>
+    <text x="225" y="20" text-anchor="middle" fill="#222" font-size="10">DISCOVER</text><path d="M200 25h50a4 4 0 0 1-4 4h-42a4 4 0 0 1-4-4" fill="#f58220"/>
+    <path d="M278 4 267 8v7c0 7 4.5 12 11 14 6.5-2 11-7 11-14V8zm0 4 7 2v5c0 5-2.8 8.8-7 10.8-4.2-2-7-5.8-7-10.8v-5z" fill="#16845b"/>
+    <path d="m275.5 17 2 2 4-4" fill="none" stroke="#16845b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="300" y="20" fill="#334155" font-size="8">SSL SECURE</text><text x="300" y="29" fill="#64748b" font-size="7">SITE</text>
+  </g>
+</svg>
